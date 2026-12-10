@@ -1,0 +1,14 @@
+name: GokturkTabScoreboard
+version: 1.0.0
+main: com.gokturk.tabscoreboard.GokturkTabScoreboardPlugin
+api-version: '1.21.11'
+author: Gokturk
+softdepend:
+  - LuckPerms
+  - Vault
+  - PlaceholderAPI
+commands:
+  sb:
+    description: TAB ve Scoreboard ayarlarini yeniler.
+    usage: /sb reload
+    
